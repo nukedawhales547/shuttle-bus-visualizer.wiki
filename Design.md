@@ -179,7 +179,7 @@ This section identifies the potential risks and limitations associated with deve
 - [ ] Test application functionality under poor network conditions. (Owner: Testing Team, Due Date: TBD)
 - [ ] Review project limitations and prioritize essential features. (Owner: Project Team, Due Date: TBD)
 
-# UI/UX Design & Prototypes
+## UI/UX Design & Prototypes
 ## Context
 This section covers the UI design outline of the project.
 
