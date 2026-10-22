@@ -48,7 +48,9 @@ The proposed architecture consists of the following components:
 - Includes buttons for booking and cancelling reservations.
 - Displays booking confirmations and QR codes in an accessible interface.
 
-![Campus Selection](assets/campus-selection.png)
+
+<img src="https://github.com/ugouna/shuttle-bus-visualizer/blob/main/docs/design/assets/campus-selection.png" width="25%">
+
 
 ### 2. Shuttle Schedule and Availability
 - Displays shuttle routes, departure times, and available seats.
@@ -56,7 +58,8 @@ The proposed architecture consists of the following components:
 - Uses shuttle schedule and seating-capacity information provided by university administrators.
 - Prevents reservations when a shuttle is full.
 
-![Shuttle Bus Scheduler](assets/bus-scheduler.png)
+<img src="https://github.com/ugouna/shuttle-bus-visualizer/blob/main/docs/design/assets/bus-scheduler.png" width="25%">
+
 
 ### 3. Reservation Management
 
@@ -71,7 +74,7 @@ The proposed architecture consists of the following components:
 - Allows students to retrieve their boarding confirmation without requiring an active internet connection.
 - Requires an appropriate verification mechanism to confirm that QR codes correspond to valid reservations.
 
-![QR Code Generation](assets/QR-code-generation.png)
+<img src="https://github.com/ugouna/shuttle-bus-visualizer/blob/main/docs/design/assets/QR-code-generation.png" width="25%">
 
 ### 5. Data Storage and Connectivity
 
