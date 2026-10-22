@@ -193,7 +193,7 @@ This section covers the UI design outline of the project.
 ### Next Steps
 - [ ] Fill out UI/UX document with ideas and layout
 - [ ] Design prototypes of UI on Figma
-- [ ] Upload Different Designs to GitHub on this* branch
+- [ ] Upload Different Designs to GitHub
 
 ---
 _*Source: shuttle-bus-visualizer Repository (`/docs/design/`)*_
