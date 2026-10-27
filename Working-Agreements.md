@@ -19,4 +19,4 @@
 - **Idea 2 (Amaar):** Create 2 project milestones (`proposal-signoff` and `sprint-1`) so everyone clearly sees our upcoming deadlines.
 - **Idea 3 (Muhammad):** Write 8 to 12 simple GitHub issues with clear titles and descriptions based on our Wiki design pages.
 - **Idea 4 (Ayaan):** Set up a clean Kanban project board with `Todo`, `In progress`, and `Done` columns to track workload fairly.
-- **Idea 5 (Abonde):** Create basic saved board views (`My issues` and `By milestone`) so members can quickly view their own work.
+- **Idea 5 (Abonde):** Create basic saved board views (`My issues` and `By milestone` and `Needs review` ) so members can quickly view their own work.
