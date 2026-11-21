@@ -6,3 +6,5 @@
   - [Risks & Constraints](./Design#risks--constraints)
   - [UI/UX](./Design#ui-ux)
 - [[Proposal]]
+- [[Project update week 7|Project Update (Week 7)–CSSD1161]]
+- [[Project update week 9|Project Update (Week 9)–CSSD1161]]
