@@ -24,9 +24,9 @@ The project's specific objectives are to:
 | Name | Role | Responsibility |
 |---|---|---|
 | Ayaan Ahmed | Developer | Developed the application |
-| Amaar Mingo | - | - |
-| Ugo Unachukwu | - | - |
-| Abonde Ndahayo | - | - |
+| Amaar Mingo | Scribe | - |
+| Ugo Unachukwu | Reviewer | - |
+| Abonde Ndahayo | Coordinator | - |
 | Muhammad Tahir | Designer | Focused on interface design, visual consistency, and accessibility improvements. |
 
 ## 2. Technologies & Development Tools
@@ -249,15 +249,15 @@ Ayaan contributed to the development of the application and gained experience im
 
 Muhammad focused on interface design, visual consistency, and accessibility improvements. This included contributing to the application's layout, colour scheme, and overall user experience.
 
-**Amaar Mingo – role**
+**Amaar Mingo – Scribe**
 
 lorem ipsum dolor sit amet
 
-**Ugo Unachukwu – role**
+**Ugo Unachukwu – Reviewer**
 
 lorem ipsum dolor sit amet
 
-**Abonde Ndahayo – role**
+**Abonde Ndahayo – Coordinator**
 
 lorem ipsum dolor sit amet
 
@@ -276,3 +276,4 @@ Overall, the project helped the team develop a better understanding of how softw
 
 ## 8. References
 
+Quick start – react. (n.d.). https://react.dev/learn
