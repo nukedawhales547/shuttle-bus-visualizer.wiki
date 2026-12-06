@@ -11,7 +11,7 @@
 - Placeholder (Week 6) # can someone add this :)
 
 ## Final Documentation
-- [Introduction & Project Overview](./Final-Documentation#introduction)
+- [Introduction & Project Overview](./Project-Final-Documentation#1-introduction)
 - [User Documentation](./Final-Documentation#user-documentation)
 - [Technical Documentation](./Final-Documentation#technical-documentation)
 - [Developer Documentation](./Final-Documentation#developer-documentation)
