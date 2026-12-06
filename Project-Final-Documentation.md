@@ -24,17 +24,20 @@ The project's specific objectives are to:
 | Name | Role | Responsibility |
 |---|---|---|
 | Ayaan Ahmed | Developer | Developed the application |
-| Amaar Mingo | Scribe | - |
-| Ugo Unachukwu | Reviewer | - |
-| Abonde Ndahayo | Coordinator | - |
+| Amaar Mingo | Scribe | Maintained project documentation, meeting notes, user stories, and written specifications. |
+| Ugo Unachukwu | Reviewer | Reviewed pull requests, verified functionality against requirements, and conducted quality assurance testing. |
+| Abonde Ndahayo | Coordinator | Facilitated team meetings, coordinated schedules and milestones, and kept tasks on track. |
 | Muhammad Tahir | Designer | Focused on interface design, visual consistency, and accessibility improvements. |
 
 ## 2. Technologies & Development Tools
 
 | Technology/Tool | Purpose |
 |---|---|
-| React | - |
-| - | - |
+| React | Used to build the component based frontend user interface and manage interactive application state. |
+| JavaScript | Used to implement route filtering, seat reservation logic, capacity updates, and offline storage handling. |
+| Tailwind CSS | Used for responsive mobile first styling, layout structure, and theme implementation. |
+| Localstorage | Used for client side persistence so saved reservations and QR boarding passes remain accessible offline. |
+| NodeJS & npm | Used to manage project dependencies and run the local development server |
 | Figma | Used for interface planning, wireframes, and visual design |
 | Visual Studio Code | Used as the primary code editor |
 | GitHub | Used for source code management, version control, collaboration, and project documentation |
@@ -251,15 +254,15 @@ Muhammad focused on interface design, visual consistency, and accessibility impr
 
 **Amaar Mingo – Scribe**
 
-lorem ipsum dolor sit amet
+Amaar contributed by organising project documentation, recording meeting notes, and keeping user stories and specifications aligned throughout development, gaining experience in translating team discussion into clear technical documentation.
 
 **Ugo Unachukwu – Reviewer**
 
-lorem ipsum dolor sit amet
+Ugo contributed through pull request, functional verification, and edge-case testing, gaining experience in identifying usability and state-management issues early to maintain application reliability. 
 
 **Abonde Ndahayo – Coordinator**
 
-lorem ipsum dolor sit amet
+Abonde's role was to facilitate team meetings, coordinate schedules and milestones, and help keep project tasks on track. This responsibility supported communication and organization throughout the project. Through this role, Abonde gained experience coordinating team activities, tracking progress, and helping members work toward shared deadlines.
 
 ### 7.3 Challenges and Lessons Learned
 The project presented several learning opportunities related to frontend development and teamwork.
