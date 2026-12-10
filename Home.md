@@ -1,6 +1,6 @@
 # YorkU Shuttle Bus Visualizer - Project Wiki
 
-> Group Name: Devs-On-The-Go
+> Group Name: Devs-On-The-Go  
 > Last Updated: 12/09/2026
 
 ## Design
