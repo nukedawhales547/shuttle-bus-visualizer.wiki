@@ -7,6 +7,10 @@ The Shuttle Bus Visualizer is a mobile-friendly web application designed to impr
 
 The project focuses on making shuttle transportation more convenient and accessible by providing a simple interface for viewing available routes, managing reservations, and retrieving previously saved boarding passes, including when an internet connection is unavailable.
 
+<img width="417" height="494" alt="image" src="https://github.com/user-attachments/assets/8332357b-24ca-4784-9d9c-b2b44dd677fe" />
+
+Fig1: Schedule page illustrating the operational complexity of York University’s current shuttle management system.
+
 ### 1.2 Project Objectives
 The main objective of the Shuttle Bus Visualizer is to improve how students access and use York University's shuttle bus services.
 
@@ -29,6 +33,8 @@ The project's specific objectives are to:
 | Abonde Ndahayo | Coordinator | Facilitated team meetings, coordinated schedules and milestones, and kept tasks on track. |
 | Muhammad Tahir | Designer | Focused on interface design, visual consistency, and accessibility improvements. |
 
+Table 1: Team members and roles
+
 ## 2. Technologies & Development Tools
 
 | Technology/Tool | Purpose |
@@ -42,6 +48,7 @@ The project's specific objectives are to:
 | Visual Studio Code | Used as the primary code editor |
 | GitHub | Used for source code management, version control, collaboration, and project documentation |
 
+Table 2: technologies and development tools used in this project
 
 ## 3. System Architecture
 
@@ -76,6 +83,11 @@ The visual design uses a dark theme with the following primary colours:
 - Status Green: vivid green (#06BC1B)
 - Status Orange: sunset orange (#FF8904)
 
+
+<img width="536" height="450" alt="image" src="https://github.com/user-attachments/assets/182b4856-16dd-492e-b8c8-30cd0c688e90" />
+
+Fig 2: Login page for secure login
+
 ### 3.3 Schedule and Route Management
 
 The application organizes shuttle information by campus and destination.
@@ -88,6 +100,10 @@ Students can select from the supported campus routes:
 
 Shuttle departure information is displayed in an organized format to help students identify suitable departure times.
 
+<img width="601" height="92" alt="image" src="https://github.com/user-attachments/assets/21a2f764-230a-46e8-a789-32cac5063df4" />
+
+Fig 3: Filters for quick route selection
+
 ### 3.4 Reservation Management
 The reservation component allows users to reserve available shuttle seats.
 
@@ -99,12 +115,18 @@ Its main functionality includes:
 - Providing pickup location details.
 - Cancelling an existing reservation.
 
-The reservation interface is designed to make the booking process simple and straightforward.
+<img width="425" height="358" alt="image" src="https://github.com/user-attachments/assets/e796ed49-1a3a-455b-bf7e-27c988328190" />
+
+Fig 4: Reservation page providing one click reservation
 
 ### 3.5 QR Code Generation
 After a reservation is confirmed, the application generates a QR code associated with the booking.
 The QR code acts as a digital boarding pass that users can retrieve through the application.
 The QR functionality is designed to support convenient boarding pass access without requiring users to repeatedly complete the reservation process.
+
+<img width="601" height="632" alt="image" src="https://github.com/user-attachments/assets/7d25a44e-f87a-4ffc-b614-6282e2de7c90" />
+
+Fig 5: Offline boarding pass accessible even without Internet connectivity
 
 ### 3.6 Local Data Storage
 The application uses browser LocalStorage to retain relevant reservation and QR code information.
@@ -230,15 +252,10 @@ The final implementation should be evaluated against the original user stories a
 ## 7. Reflection
 ### 7.1 Team Reflection
 Throughout the development of the Shuttle Bus Visualizer, the team gained experience working collaboratively on a software development project.
-
 The project required the team to coordinate different responsibilities, discuss design decisions, and work toward a shared application goal.
-
 One important aspect of the project was translating the initial design proposal into a functional web application. This required consideration of both the application's visual appearance and its underlying functionality.
-
 The team also gained experience using development tools such as GitHub, Visual Studio Code, and Figma. These tools helped organize the project, manage design decisions, and support collaboration.
-
 Some of the main challenges involved coordinating development tasks, maintaining consistency between the design and implementation, and considering how the application should handle situations such as limited internet connectivity and changing shuttle availability.
-
 Overall, the project provided valuable experience in teamwork, communication, problem-solving, and the software development process.
 
 ### 7.2 Individual Reflections
@@ -246,7 +263,7 @@ Each team member contributed to the project through different responsibilities a
 
 **Ayaan Ahmed – Developer**
 
-Ayaan contributed to the development of the application and gained experience implementing the project using React and supporting frontend technologies.
+Ayaan contributed to the development of the application and gained experience implementing the project using React and supporting frontend technologies. He also participated in project documentation.
 
 **Muhammad Tahir – Designer**
 
@@ -258,7 +275,7 @@ Amaar contributed by organising project documentation, recording meeting notes, 
 
 **Ugo Unachukwu – Reviewer**
 
-Ugo contributed through pull request, functional verification, and edge-case testing, gaining experience in identifying usability and state-management issues early to maintain application reliability. 
+Ugo contributed through pull request, functional verification, and edge-case testing, gaining experience in identifying usability and state-management issues early to maintain application reliability.
 
 **Abonde Ndahayo – Coordinator**
 
@@ -279,4 +296,20 @@ Overall, the project helped the team develop a better understanding of how softw
 
 ## 8. References
 
-Quick start – react. (n.d.). https://react.dev/learn
+Figma. (n.d.). _Figma_. Help.Figma.Com. Retrieved October 5, 2026, from 
+https://help.figma.com/hc/en-us
+
+GitHub. (2024). _GitHub.Com help documentation_. Docs.Github.Com. 
+https://docs.github.com/en
+
+MDN Contributors. (2023, September 25). _Javascript_. MDN Web Docs. 
+https://developer.mozilla.org/en-US/docs/Web/javascript
+
+Microsoft. (n.d.). _Getting started with visual studio code._ Code.Visualstudio.Com. Retrieved November 10, 2026, from https://code.visualstudio.com/docs/introvideos/basics
+
+npm. (n.d.). NPM documentation. Docs.Npmjs.Com. Retrieved November 12, 2026, from https://docs.npmjs.com/
+
+React. (2024). _Quick start._ React.Dev. https://react.dev/learn
+
+Tailwind. (2025). _Installing with vite - installation_. Tailwind CSS. Tailwindcss.Com. 
+https://tailwindcss.com/docs/installation/using-vite
