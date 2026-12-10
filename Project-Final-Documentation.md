@@ -1,5 +1,4 @@
-
-# Final Documentation
+# YorkU Shuttle Bus Visualizer - Final Documentation
 
 ## 1. Introduction
 ### 1.1 Project Overview
