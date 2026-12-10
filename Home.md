@@ -7,7 +7,7 @@
 - [Risks & Constraints](./Design#risks--constraints)
 - [UI/UX](./Design#uiux-design--prototypes)
 
-## Proposal
+## Design Proposal
 - Placeholder (Week 6) # can someone add this :)
 
 ## Final Documentation
