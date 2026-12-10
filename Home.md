@@ -1,6 +1,6 @@
 # Project Wiki
 
-## Design (jump to sections)
+## Design
 - [User Stories & Acceptance](./Design#user-stories--acceptance)
 - [Architecture & Components](./Design#architecture--components)
 - [Data & Content](./Design#data--content)
@@ -8,7 +8,19 @@
 - [UI/UX](./Design#uiux-design--prototypes)
 
 ## Design Proposal
-- Placeholder (Week 6) # can someone add this :)
+- [Revision History](./Design-Proposal#revision-history)
+- [Project Overview](./Design-Proposal#1-project-overview)
+- [Requirements](./Design-Proposal#2-requirements)
+- [Figma Design](./Design-Proposal#3-figma-design)
+- [Information Architecture and Data](./Design-Proposal#4-information-architecture-and-data)
+- [UI Specifications](./Design-Proposal5-ui-specifications)
+- [Interaction Design](./Design-Proposal#6-interaction-design)
+- [System Overview](./Design-Proposal#7-system-overview)
+- [GitHub Workflow](./Design-Proposal#8-github-workflow)
+- [Testing Plan](./Design-Proposal#9-testing-plan)
+- [Accessibility and Inclusion](./Design-Proposal#10-accessibility-and-inclusion)
+- [Risks and Mitigations](./Design-Proposal#11-risks-and-mitigations)
+- [Milestones and Schedule](./Design-Proposal#12-milestones-and-schedule)
 
 ## Final Documentation
 - [Introduction](./Project-Final-Documentation#1-introduction)
